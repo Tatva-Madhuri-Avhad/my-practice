@@ -1,0 +1,70 @@
+
+/* Common settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+/* Desktop layout */
+.page {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+.menu {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: #e5e7eb;
+    padding: 20px;
+}
+
+.menu a {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+
+    .page {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .menu {
+        width: 100%;
+        flex-shrink: 1;
+    }
+
+    .content {
+        width: 100%;
+        flex: none;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 500px;
+    }
+}
