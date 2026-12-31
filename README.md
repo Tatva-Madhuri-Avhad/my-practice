@@ -40,4 +40,3 @@ This is my Employee Form page created using HTML and CSS.
 - How to commit and push changes.
 Below is the screenshot of my GitHub practice repository.
 
-![My GitHub Practice Repository](screenshots/screenshot.png)
