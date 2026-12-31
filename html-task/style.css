@@ -42,10 +42,10 @@ body {
 
 .content {
     flex: 1;
+    min-width: 0;
     padding: 30px;
     overflow-x: auto;
 }
-
 .content h1 {
     margin-bottom: 15px;
     color: #243447;
@@ -128,4 +128,26 @@ form button {
 
 form button:hover {
     background-color: #3b82f6;
+}
+ 
+.button {
+    display: inline-block;
+    background-color: #243447;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.button:hover {
+    background-color: #3b82f6;
+}
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
 }
